@@ -1,9 +1,20 @@
 # Victor Casado
 
-CS student at the University of Maryland. I build robotics software and embedded firmware. Looking for Summer 2027 software engineering internships.
+Computer Engineering student at the University of Maryland, graduating May 2029. I like zero-to-one work: building the first useful version of something. Looking for Summer 2027 internships in software engineering, applied AI, or fintech.
 
-- **[atreides](https://github.com/Victor-Casado/atreides)**: the top-performing Scrabble bot at the SpacetimeDB hackathon. It bids in letter auctions with a phase-based strategy and includes an offline simulator that evolves bidding settings.
-- **[S2-Loop](https://github.com/Victor-Casado/S2-Loop)**: a ROS 2 / Gazebo simulation where a vehicle plans A* paths to five waypoints around randomized obstacles.
-- **[phase2-E2](https://github.com/Victor-Casado/phase2-E2)**: Zephyr firmware for an ESP32, with a custom device module and devicetree binding, that parses numbers sent over UART. It builds and passes its parser tests but hasn't been tested on hardware yet.
+### Saaf Finance, software engineering intern (Jun–Aug 2026, Dec 2025–Jan 2026)
+- Built a RAG system that ingests Slack, Linear, Notion, and meeting transcripts so internal tools can use company knowledge. Other engineers later built a Slackbot and an MCP server on top of it.
+- Built agent workflows that research each new Linear ticket and review pull requests for correctness, security, docs, and acceptance criteria before a person sees them.
+- Prototyped a loan-document AI that classifies a borrower's files, extracts key fields, and flags missing or mismatched documents in under 10 seconds per document.
 
-TypeScript · Python · C/C++ · ROS 2 · Zephyr
+The Saaf code is private. Case studies are at [victorcasado.me](https://victorcasado.me).
+
+### Projects
+- **[atreides](https://github.com/Victor-Casado/atreides)**: the top-performing Scrabble bot at the SpacetimeDB hackathon.
+- **[devoroyale](https://github.com/Victor-Casado/devoroyale)**: led a four-person team that built and deployed a browser-based 2D multiplayer combat game with Node.js, WebSockets, Pixi.js, and SQLite.
+- **[enes100](https://github.com/Victor-Casado/enes100)**: movement and navigation code for an autonomous over-terrain vehicle. The team won Most Innovative Design in UMD's ENES100.
+- **[Graphics-LinAlg](https://github.com/Victor-Casado/Graphics-LinAlg)**: a rasterization 3D graphics engine written from scratch in Python.
+
+Python · TypeScript · C/C++ · RAG · AI agents · Node.js
+
+[victorcasado.me](https://victorcasado.me) · [LinkedIn](https://www.linkedin.com/in/victorthecasado/)
