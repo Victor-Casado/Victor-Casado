@@ -2,7 +2,7 @@
 
 Computer Engineering student at the University of Maryland (3.97 GPA), graduating May 2029. I like zero-to-one work: building the first useful version of something. Looking for Summer 2027 internships in software engineering, applied AI, or fintech.
 
-### Saaf Finance, software engineering intern (Jun–Aug 2026, Dec 2025–Jan 2026)
+### Saaf Finance, Software Engineering Intern (Jun–Aug 2026, Dec 2025–Jan 2026)
 - Built a RAG system that ingests Slack, Linear, Notion, and meeting transcripts so internal tools can use company knowledge. Other engineers later built a Slackbot and an MCP server on top of it.
 - Built agent workflows that research each new Linear ticket and review pull requests for correctness, security, docs, and acceptance criteria before a person sees them.
 - Prototyped a loan-document AI that classifies a borrower's files, extracts key fields, and flags missing or mismatched documents in under 10 seconds per document.
@@ -10,7 +10,7 @@ Computer Engineering student at the University of Maryland (3.97 GPA), graduatin
 The Saaf code is private. Case studies are at [victorcasado.me](https://victorcasado.me).
 
 ### Terrapin Works Electric Boat Team, Controls and Autonomy Subteam Lead (Aug 2026–present)
-I coordinate the controls and autonomy subteam as the team designs and builds electric boats for collegiate racing, including ASNE's Promoting Electric Propulsion competition. [Team profile](https://electricboat.umd.edu/team/victor-casado/)
+I coordinate the controls and autonomy subteam as the team designs and builds electric boats for collegiate racing, including the American Society of Naval Engineers' Promoting Electric Propulsion competition. [Team profile](https://electricboat.umd.edu/team/victor-casado/)
 
 ### Projects
 - **[atreides](https://github.com/Victor-Casado/atreides)**: the top-performing Scrabble bot at the SpacetimeDB hackathon.
